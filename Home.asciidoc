@@ -1,1 +1,11 @@
 Willkommen im Streamical Wiki. Hier findest Du alle Informationen rund um Streamical.
+
+# Namenskonvention
+- Klassen werden groß gschrieben
+- Funktionen werden klein geschrieben
+- Codestyle in Englisch
+- Kommentare in Englisch
+- ToDos in Englisch
+- Dokumentation zu Release in Englisch 
+- Getting Started multilingual
+- Parameter haben Prefix _ (Unterstrich)
